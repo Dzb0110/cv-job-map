@@ -1,0 +1,2 @@
+NLP Research Scientist (sample job description)
+Advance the state of the art in language models. Design experiments, train and fine-tune transformer models, publish at venues like ACL and NeurIPS, and turn research into product features. Requirements: PhD or MS with publications, deep learning, PyTorch, transformers, fine-tuning (LoRA), evaluation methodology, strong maths and statistics.

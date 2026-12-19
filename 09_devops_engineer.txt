@@ -1,0 +1,2 @@
+DevOps Engineer (sample job description)
+Automate infrastructure and deployments. Manage Kubernetes clusters, write Terraform for AWS, build CI/CD pipelines with GitHub Actions, and set up monitoring and alerting with Prometheus and Grafana. Requirements: Linux, Bash, Docker, Kubernetes, Terraform, AWS, networking basics, on-call experience.

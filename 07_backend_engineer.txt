@@ -1,0 +1,2 @@
+Backend Software Engineer (sample job description)
+Design and build scalable microservices for a payments platform. Write Java and Spring Boot services, design REST APIs, work with PostgreSQL and Redis, and use Kafka for event streaming. Own reliability: monitoring, on-call, performance tuning. Requirements: Java, data structures and algorithms, system design, SQL, distributed systems.

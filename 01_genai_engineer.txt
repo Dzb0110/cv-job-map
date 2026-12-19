@@ -1,0 +1,2 @@
+GenAI Engineer (sample job description)
+Build LLM-powered applications for enterprise clients. Design and ship RAG pipelines: document ingestion, chunking, embeddings, vector databases (Chroma, Pinecone, Azure AI Search) and retrieval with citations. Use Azure OpenAI and LangChain or LangGraph to build agents with tool calling. Evaluate answer quality with RAGAS, add guardrails against prompt injection, deploy with Docker and FastAPI. Requirements: Python, prompt engineering, vector search, cloud (Azure or AWS), 3+ years experience.

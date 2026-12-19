@@ -1,0 +1,2 @@
+Frontend Developer (sample job description)
+Build fast, accessible web apps with React and TypeScript. Turn Figma designs into reusable UI components, manage state, write unit and end-to-end tests, and improve page performance. Requirements: JavaScript, TypeScript, React, HTML, CSS, REST APIs, testing with Jest or Playwright, an eye for design.

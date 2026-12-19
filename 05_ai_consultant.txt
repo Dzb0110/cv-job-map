@@ -1,0 +1,2 @@
+AI Consultant, Generative AI (sample job description)
+Work with clients in banking, insurance and healthcare to find and deliver generative AI use cases. Run discovery workshops, build proof-of-concepts with Azure OpenAI and RAG, estimate business value and present to executives. Requirements: hands-on LLM and Python skills, Azure or AWS AI services, client-facing communication, translating technical work into business impact, AI-102 certification a plus.

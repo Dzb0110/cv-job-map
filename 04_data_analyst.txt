@@ -1,0 +1,2 @@
+Data Analyst (sample job description)
+Turn business data into clear reports. Write SQL queries, clean data in Excel and Python, and build Power BI dashboards for sales and operations teams. Track KPIs, find trends and present weekly insights to managers. Requirements: SQL, Excel, Power BI or Tableau, attention to detail, good communication.

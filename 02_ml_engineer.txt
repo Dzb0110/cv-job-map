@@ -1,0 +1,2 @@
+Machine Learning Engineer (sample job description)
+Train, deploy and monitor machine learning models in production. Build training pipelines in PyTorch, track experiments with MLflow, serve models behind low-latency APIs, and monitor drift. Work with feature stores, Kubernetes and CI/CD for ML (MLOps). Requirements: strong Python, deep learning, model serving, data pipelines (Airflow or Prefect), AWS SageMaker or Azure ML, solid software engineering and data structures.

@@ -1,0 +1,2 @@
+Data Scientist, Product Analytics (sample job description)
+Use data to guide product decisions. Design and analyse A/B tests, define product metrics and dashboards, build predictive models (regression, classification, gradient boosting) and explain results to non-technical stakeholders. Requirements: SQL, Python (pandas, scikit-learn), statistics and hypothesis testing, experiment design, storytelling with data, Tableau or Power BI.
