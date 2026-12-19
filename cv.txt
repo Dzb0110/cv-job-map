@@ -1,0 +1,62 @@
+                                             Disharee Bhowmick
+                            Generative AI · LLMs · RAG · Machine Learning · Python · Deployment
+    Auburn, Alabama, USA | dzb0110@auburn.edu | +1 334-734-1894 | dzb0110.github.io/portfolio | Available for full-time roles
+Summary
+M.S. in Computer Science with nearly 4 years of industry experience and 2+ years of ML research. At Cognizant, built the
+support-analyst side of an LLM assistant for incident triage: hybrid BM25 and Chroma vector retrieval feeding a RAG layer on
+Azure OpenAI restricted to retrieved sources. Research adapts vision-language models to video; first-author paper in Pattern
+Recognition Letters (2026). Looking for roles in AI engineering, machine learning and data science.
+Professional Experience
+ Cognizant Technology Solutions                                                                                    Sep 2019 – Jun 2023
+ Programmer Analyst Trainee → Programmer Analyst → Associate                                                                Pune, India
+ Completed Cognizant's graduate training in data analysis, statistics, and Python (Sep 2019 – Feb 2020).
+ Generative AI (Mar 2022 – Jun 2023)
+• Built the support-analyst side of an LLM assistant for L1/L2 incident triage, pulling live ServiceNow incidents via the REST API
+   and matching them to 30–40K historical records from Snowflake plus SOPs and runbooks.
+• Implemented hybrid retrieval, with BM25 for error codes, hostnames and KB IDs and the Chroma vector database for paraphrased
+   descriptions, feeding a RAG layer on GPT-3.5 (Azure OpenAI) restricted to the retrieved sources.
+• Engineered prompts that returned structured answers with evidence, next steps and cited sources, validated by SMEs and tower
+   leads; built a Runbook Generator that converts unstructured SOPs into standard troubleshooting procedures.
+• Containerized the FastAPI service with Docker and worked with a DevOps teammate on Git-based CI/CD with automated tests
+   ahead of deployment; logged queries, retrieved sources, latency and errors during testing.
+ Machine Learning, Internal Project (Mar 2021 – Feb 2022)
+• Led development of a predictive analytics model on 100K+ records, selecting the final approach by benchmarking supervised and
+   ensemble models built with scikit-learn and pandas.
+ Data Analytics (Mar 2020 – Feb 2021)
+• Reduced recurring IT incidents by 25% for enterprise clients by pinpointing root causes in incident data with SQL and Python,
+   working with operations teams on fixes, and tracking before/after impact in Power BI and Tableau.
+ Machine Learning Researcher, Machine Learning & Computer Vision                                                      Jun 2025 – present
+ Graduate Research Assistant (M.S.)                                                                          Summer 2024 – May 2025
+ Auburn University, Dept. of Computer Science & Software Engineering                                                        Auburn, AL
+• Enabled video models to recognize and localize actions outside their training categories by adapting Vision-Language Models to
+   temporal segmentation.
+• Cut time-series input size by up to 30x while retaining 85–90% of full-resolution accuracy across 150+ classification and
+   forecasting datasets, by designing STaTS, an unsupervised change-detection method in Python/PyTorch (first author, Pattern
+   Recognition Letters, 2026).
+• Estimated livestock respiration from video without contact sensors by co-developing a computer vision pipeline for
+   smart-agriculture monitoring (IEEE MWSCAS, 2026).
+Skills
+• Generative AI & Vision: LLM applications, RAG, hybrid search (BM25 + vector), Chroma, prompt engineering, Azure OpenAI,
+  LLM fine-tuning (LoRA), Transformers, Vision-Language Models, CNNs, video analysis
+• MLOps & Cloud: FastAPI, REST APIs, Docker, CI/CD, Git, code review, Agile, Databricks, Azure ML, MLflow, Kubernetes,
+  model deployment & monitoring, ML governance
+• ML & Statistics: Predictive modeling, time series, anomaly detection, supervised & unsupervised learning, XGBoost, CatBoost,
+  ensembles, feature engineering, model evaluation, hypothesis testing, physics-informed & hybrid modeling
+• Languages & Data: Python, SQL, scikit-learn, PyTorch, TensorFlow, pandas, polars, NumPy, Spark/PySpark, Snowflake, data
+  engineering, data warehousing, IoT/sensor data, Power BI, Tableau
+Education
+M.S., Computer Science, Auburn University | GPA 3.91                                                             Aug 2023 – May 2025
+B.Tech., Computer Science, University of Engineering and Management, Kolkata | GPA 3.6                            Aug 2015 – Jul 2019
+Publications
+• Bhowmick, D., Ramanathan, R., Aakur, S. N. STaTS: Structure-aware temporal sequence summarization via statistical window
+  merging. Pattern Recognition Letters, 202, 135–140, 2026.
+• Palem, R. R., Garcia-Ascolani, M. E., Bhowmick, D., et al. Vision-Based Livestock Respiratory Monitoring for Smart Agriculture
+  Sensing Systems. IEEE MWSCAS, 2026.
+• Palem, R. R., Bhowmick, D., et al. Signal-aware cattle respiration rate estimation from commodity RGB video. Smart Agricultural
+  Technology, 15, 102764, 2026.
+• Preprints: CVT-Bench, multimodal LLM evaluation (arXiv:2603.21114, 2026); video-based livestock respiration estimation.
+Awards & Teaching
+• 100+ Women Strong Outstanding Graduate Award (2026; $2,000), Samuel Ginn College of Engineering; sole CSSE nominee,
+  ACM SIGHPC Fellowship; Rising Star and Star of the Month awards, Cognizant.
+• Graduate Teaching Assistant, Auburn: Lead TA, Algorithms; TA, Formal Languages; Lab Instructor, Intro to Engineering.
+
